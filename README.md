@@ -20,7 +20,7 @@ Rebuilt the team's fire spread model on the Rothermel equations, one step at a t
 |---|---|
 | [TriCoach](https://tricoach.tatiananohra5.workers.dev/?demo) | Daily triathlon session written from Garmin data and a morning check-in, checked against fixed training rules and sent to the watch. Used by 3 athletes. React, TypeScript, Cloudflare Workers, D1, Groq. |
 | [Locus](https://github.com/Nohra2005/locus) | Visual fashion search: YOLOv8 finds the item, Fashion-CLIP embeds it, Qdrant returns the closest products. Recall@5 of 0.97 against 0.12 for keyword search. Kubernetes on Azure, MLflow, Grafana. |
-| ClubOps | Agent that keeps a student club's know-how across cabinet handovers and drafts its event paperwork. Every action waits for a person's approval. Three-person team, in progress. |
+| ClubOps(https://github.com/Nohra2005/ClubOps) | Agent that keeps a student club's know-how across cabinet handovers and drafts its event paperwork. Every action waits for a person's approval. Three-person team, in progress. |
 | [Maguy](https://github.com/Nohra2005/openear) · [ReAct version](https://github.com/Nohra2005/C4) | Sales assistant for OpenEar that answers only from the store's files, with a second model call that rejects invented facts. Tested 14 setups on 10 questions each. |
 | [Jumanji](https://github.com/Nohra2005/Jumanji-Board-Game) | Board game with 20 Hall-effect sensors, 4 ultrasonic sensors and a BLE die on an ESP32, run from a Raspberry Pi. Four-person team, University of Sydney. |
 
